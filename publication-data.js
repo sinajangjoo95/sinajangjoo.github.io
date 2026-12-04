@@ -2,13 +2,18 @@ window.SJ_PUBLICATIONS = [
   {
     title: "Contested Rule Formation under Institutional Mismatch",
     year: "2026",
-    status: "inpress",
-    statusLabel: "In press",
+    status: "published",
+    statusLabel: "Published",
     primaryArea: "crf",
     areas: ["crf", "ai"],
-    citation: "Jangjoo, S. (in press). Contested rule formation under institutional mismatch: A framework for early-phase governance of disruptive innovations. Policy Studies Journal.",
+    citation: "Jangjoo, S. (2026). Contested rule formation under institutional mismatch: A framework for early-phase governance of disruptive innovations. Policy Studies Journal, 54(3), e70155.",
     description: "Develops a framework for early-phase governance of disruptive innovations by explaining how classification, jurisdiction, venue settlement, and procedural rules form under institutional mismatch.",
-    links: [],
+    links: [
+      {
+        label: "DOI",
+        url: "https://doi.org/10.1111/psj.70155"
+      }
+    ],
     summaryUrl: "post.html?post=note-crf",
     summaryLabel: "Public note"
   },
@@ -16,15 +21,19 @@ window.SJ_PUBLICATIONS = [
   {
     title: "Diagnosing Institutional Design–Implementation Gaps",
     year: "2026",
-    status: "inpress",
-    statusLabel: "In press",
+    status: "published",
+    statusLabel: "Published",
     primaryArea: "methods",
     areas: ["methods", "crf"],
-    citation: "Jangjoo, S., Tang, T., Arpan, L., Lapan, E., Little, J., & Farid, A. M. (in press). Diagnosing institutional design-implementation gaps: Visualizing institutional change mechanisms with systems modeling language and hetero-functional graph theory. Policy Studies Journal.",
-    description: "Introduces a visual systems-modeling approach for diagnosing institutional design-implementation gaps and tracing institutional change mechanisms across complex governance systems.",
+    citation: "Jangjoo, S., Tang, T., Arpan, L., Lapan, E., Webster, D. G., Bitterman, P., Little, J. C., & Farid, A. M. (2026). Diagnosing institutional design-implementation gaps: A dual-layer systems modeling language protocol for visualizing institutional change mechanisms. Policy Studies Journal, 54(3), e70146.",
+    description: "Introduces a dual-layer systems modeling language protocol for diagnosing institutional design-implementation gaps and identifying mechanisms of gradual institutional change in complex governance systems.",
     links: [
       {
-        label: "SSRN/DOI",
+        label: "DOI",
+        url: "https://doi.org/10.1111/psj.70146"
+      },
+      {
+        label: "SSRN",
         url: "https://dx.doi.org/10.2139/ssrn.5277328"
       }
     ],
