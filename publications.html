@@ -7,10 +7,9 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag("js", new Date());
-
     gtag("config", "G-QTLJDKC5LB");
   </script>
-  
+
   <script src="nav.js"></script>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1" name="viewport">
@@ -70,33 +69,6 @@
 
     .section-line {
       background: var(--accent-gold);
-    }
-
-    #publications-header .publications-intro-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(420px, 0.88fr);
-      gap: 64px;
-      align-items: start;
-      margin-top: 32px;
-    }
-
-    #publications-header .publications-intro-copy {
-      align-self: start;
-    }
-
-    #publications-header .publications-intro-copy p {
-      margin: 0;
-      max-width: 720px;
-    }
-
-    #publications-header .pipeline-feature-card {
-      align-self: start;
-    }
-
-    #publications-header .pipeline-feature-card p {
-      font-size: 0.92rem;
-      line-height: 1.6;
-      max-width: none;
     }
 
     .publication-controls {
@@ -361,12 +333,6 @@
         padding-top: 110px;
       }
 
-      #publications-header .publications-intro-grid {
-        grid-template-columns: 1fr;
-        gap: 24px;
-        margin-top: 28px;
-      }
-
       .pub-card {
         padding: 22px;
       }
@@ -408,6 +374,10 @@
     <h1 class="section-title">Publications</h1>
     <div class="section-line"></div>
 
+    <p>
+      Selected peer-reviewed publications, in-press manuscripts,
+      dissertation chapters, working papers, and research manuscripts.
+    </p>
   </section>
 
   <section class="section block" id="publications-list" style="padding-top: 0;">
@@ -422,13 +392,14 @@
     <div class="pub-grid" id="pub-grid"></div>
 
   </section>
-
 </main>
 
 <site-footer></site-footer>
+
 <script src="site-footer.js"></script>
 <script src="publication-data.js"></script>
 <script src="publication-components.js"></script>
+
 <script>
   SJPublications.renderDefault("pub-grid");
   SJPublications.attachControls("pub-grid");
